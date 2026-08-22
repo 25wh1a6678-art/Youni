@@ -1,0 +1,75 @@
+/* ── Layout ── */
+.loading { display: flex; align-items: center; justify-content: center; height: 100vh; color: #888; }
+
+/* ── Login ── */
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f8f7ff; }
+.login-card { background: #fff; border: 1px solid #e5e4e7; border-radius: 16px; padding: 48px 40px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; box-shadow: 0 4px 24px rgba(0,0,0,0.07); }
+
+/* ── Brand ── */
+.brand { font-size: 28px; font-weight: 700; color: #6c3bff; letter-spacing: -0.5px; }
+.tagline { color: #888; font-size: 15px; margin: 0; }
+
+/* ── Dashboard shell ── */
+.dashboard { min-height: 100vh; background: #f8f7ff; }
+.dash-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; background: #fff; border-bottom: 1px solid #e5e4e7; position: sticky; top: 0; z-index: 10; }
+.user-info { display: flex; align-items: center; gap: 12px; font-size: 14px; color: #555; }
+.dash-main { max-width: 960px; margin: 0 auto; padding: 32px 24px; display: flex; flex-direction: column; gap: 20px; }
+
+/* ── Card ── */
+.card { background: #fff; border: 1px solid #e5e4e7; border-radius: 12px; padding: 24px; }
+
+/* ── Avatar ── */
+.avatar-wrap { position: relative; flex-shrink: 0; }
+.avatar-circle { width: 56px; height: 56px; border-radius: 50%; background: #6c3bff; cursor: pointer; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.avatar-letter { color: #fff; font-size: 24px; font-weight: 700; }
+.avatar-img { width: 100%; height: 100%; object-fit: cover; }
+.avatar-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; font-size: 16px; opacity: 0; transition: opacity 0.2s; }
+.avatar-circle:hover .avatar-overlay { opacity: 1; }
+.avatar-menu { position: absolute; top: 64px; left: 0; background: #fff; border: 1px solid #e5e4e7; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); z-index: 20; min-width: 200px; overflow: hidden; }
+.avatar-menu button { display: block; width: 100%; text-align: left; padding: 10px 16px; font-size: 14px; background: none; border: none; cursor: pointer; color: #333; }
+.avatar-menu button:hover { background: #f5f3ff; }
+.avatar-error { font-size: 12px; color: #e53e3e; margin-top: 4px; max-width: 200px; }
+.profile-card { display: flex; align-items: center; gap: 20px; }
+.avatar { width: 56px; height: 56px; border-radius: 50%; background: #6c3bff; color: #fff; font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.profile-name { font-size: 20px; font-weight: 600; color: #1a1a2e; }
+.profile-meta { font-size: 14px; color: #888; margin-top: 4px; }
+.role-badge { background: #ede9ff; color: #6c3bff; padding: 2px 8px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+
+/* ── Two col ── */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+
+/* ── Tag editor ── */
+.tag-editor { display: flex; flex-direction: column; gap: 12px; }
+.tag-editor-header { display: flex; align-items: center; justify-content: space-between; }
+.section-label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: #888; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { background: #ede9ff; color: #6c3bff; padding: 4px 10px; border-radius: 99px; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.tag button { background: none; border: none; cursor: pointer; color: #6c3bff; font-size: 14px; padding: 0; line-height: 1; }
+.empty { font-size: 13px; color: #bbb; }
+.tag-input-row { display: flex; gap: 8px; }
+.tag-input-row input { flex: 1; border: 1px solid #e5e4e7; border-radius: 8px; padding: 6px 12px; font-size: 14px; outline: none; }
+.tag-input-row input:focus { border-color: #6c3bff; }
+
+/* ── Buttons ── */
+.btn-primary { background: #6c3bff; color: #fff; border: none; border-radius: 8px; padding: 6px 16px; font-size: 13px; cursor: pointer; }
+.btn-primary:hover { background: #5a2ee0; }
+.btn-ghost { background: none; border: 1px solid #e5e4e7; border-radius: 8px; padding: 6px 12px; font-size: 13px; cursor: pointer; color: #555; }
+.btn-ghost:hover { border-color: #6c3bff; color: #6c3bff; }
+
+/* ── Evidence ── */
+.empty-state { color: #aaa; font-size: 14px; padding: 16px 0; }
+.evidence-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.evidence-card { border: 1px solid #e5e4e7; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.evidence-title { font-size: 13px; font-weight: 600; color: #6c3bff; margin-bottom: 4px; }
+.evidence-row { display: flex; justify-content: space-between; font-size: 12px; color: #555; }
+.evidence-key { color: #999; text-transform: capitalize; }
+.evidence-progress-bar { margin-top: 6px; background: #ede9ff; border-radius: 99px; height: 8px; position: relative; overflow: hidden; }
+.evidence-progress-fill { height: 100%; background: #6c3bff; border-radius: 99px; transition: width 0.3s; }
+.evidence-progress-label { position: absolute; right: 0; top: -16px; font-size: 11px; color: #6c3bff; font-weight: 600; }
+
+/* ── Module placeholders ── */
+.module-placeholders { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.placeholder-card { background: #fff; border: 1px dashed #d0c9ff; border-radius: 12px; padding: 20px 16px; text-align: center; }
+.placeholder-title { font-size: 14px; font-weight: 600; color: #6c3bff; margin-bottom: 4px; }
+.placeholder-sub { font-size: 12px; color: #bbb; }

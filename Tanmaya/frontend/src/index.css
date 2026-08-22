@@ -1,0 +1,10 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  font: 16px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body { margin: 0; background: #f8f7ff; }
+
+#root { min-height: 100vh; }

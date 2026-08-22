@@ -1,0 +1,10 @@
+# Backend secrets & uploads
+Tanmaya/backend/.env
+Tanmaya/backend/uploads/
+Tanmaya/backend/app/__pycache__/
+Tanmaya/backend/app/routers/__pycache__/
+
+# Frontend secrets & build artifacts
+Tanmaya/frontend/.env
+Tanmaya/frontend/node_modules/
+Tanmaya/frontend/dist/
